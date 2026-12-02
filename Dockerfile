@@ -1,5 +1,5 @@
 # Rubyのバージョン
-FROM ruby:3.3.5-slim
+FROM ruby:3.3.14-slim
 
 # 作業ディレクトリ
 WORKDIR /rails
