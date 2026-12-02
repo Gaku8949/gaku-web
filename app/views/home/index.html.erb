@@ -1,0 +1,10 @@
+<h1>がくとの自己紹介</h1>
+<p>職業: <%= @profile[:role] %></p>
+<p><%= @profile[:bio] %></p>
+
+<h2>スキル</h2>
+<ul>
+  <% @profile[:skills].each do |skill| %>
+    <li><%= skill %></li>
+  <% end %>
+</ul>
